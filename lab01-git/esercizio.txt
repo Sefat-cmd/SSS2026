@@ -1,1 +1,2 @@
 Esercitazione Git SSS2026
+Nuova funzionalita
